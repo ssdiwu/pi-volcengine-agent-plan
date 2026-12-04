@@ -4,6 +4,8 @@ English · [简体中文](./README-zh.md)
 
 A custom [Pi](https://pi.dev) provider extension for the Volcengine Ark **Agent Plan** subscription.
 
+Developed and verified against Pi 1.8.0; the host Pi range is declared in `peerDependencies`.
+
 ## What it is
 
 Registers a `volcengine-agent-plan` provider that connects directly to the dedicated Agent Plan endpoint (`https://ark.cn-beijing.volces.com/api/plan/v3`) and calls models in the plan through the OpenAI-compatible Chat Completions protocol. It handles Agent Plan only — not Coding Plan, standard pay-as-you-go APIs, or other Volcengine products.
